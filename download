@@ -1,0 +1,11 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rcheck/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+# Office lock files
+~$*

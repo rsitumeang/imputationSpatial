@@ -1,0 +1,10 @@
+"method","variable","RMSE","MAE","NRMSE"
+"KNN","x3_health_workers",415.3167,223.27,0.1378
+"KNN","x4_no_electricity",26.7538,18.3732,0.2675
+"KNN","x5_clean_water",28.614,22.2879,0.29
+"MICE","x3_health_workers",382.4605,211.5587,0.1269
+"MICE","x4_no_electricity",25.5846,18.0284,0.2558
+"MICE","x5_clean_water",30.4462,24.6619,0.3086
+"MissForest","x3_health_workers",353.9405,195.8575,0.1175
+"MissForest","x4_no_electricity",22.1234,15.9693,0.2212
+"MissForest","x5_clean_water",24.5772,21.2437,0.2491

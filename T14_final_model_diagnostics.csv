@@ -1,0 +1,8 @@
+"test","statistic","p_value"
+"Kolmogorov-Smirnov (normality)",0.0859,0.0901
+"Breusch-Pagan (homoscedasticity)",5.9146,0.3146
+"Moran's I residuals 2020",0.0393,0.2434
+"Moran's I residuals 2021",-0.0457,0.59
+"Moran's I residuals 2022",0.0066,0.3691
+"Moran's I residuals 2023",-0.0149,0.4592
+"Moran's I residuals 2024",0.0427,0.237

@@ -1,0 +1,5 @@
+"weights","mean_neighbours","min_neighbours","max_neighbours"
+"Queen",4.9524,2,8
+"2-NN",2,2,2
+"3-NN",3,3,3
+"Distance",9.5238,1,16

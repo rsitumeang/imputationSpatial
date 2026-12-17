@@ -1,0 +1,7 @@
+"variable","n_missing","n_observed","pct_missing"
+"y_food_security",0,210,0
+"x1_poverty",0,210,0
+"x2_jhs_schools",0,210,0
+"x3_health_workers",112,98,53.33
+"x4_no_electricity",1,209,0.48
+"x5_clean_water",1,209,0.48

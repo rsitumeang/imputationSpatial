@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Imputation (MICE, KNN, MissForest) and spatial panel models of food security, Papua Island 2020–2024"
+authors:
+  - family-names: Situmeang
+    given-names: Radian Januari
+    affiliation: "Department of Statistics, Universitas Cenderawasih, Jayapura, Indonesia"
+license: MIT
+date-released: 2026-12-17
+references:
+  - type: article
+    title: "Data Imputation and Spatial Panel Modelling of Food Security Drivers in Papua Island"
+    authors:
+      - family-names: Situmeang
+        given-names: Radian Januari
+      - family-names: Titalessy
+        given-names: Pisi Bethania
+      - family-names: Beno
+        given-names: Ishak Semuel
+      - family-names: Kmuwarak
+        given-names: Remuz MB
+    journal: "CAUCHY – Jurnal Matematika Murni dan Aplikasi"
+    volume: 11
+    issue: 1
+    year: 2026
+    doi: 10.18860/cauchy.v11i1.32446
